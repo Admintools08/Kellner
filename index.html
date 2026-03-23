@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kellner — The Regular Maker | Strategic Market Report 2026</title>
+<meta name="description" content="Kellner — AI-powered customer memory for Indian restaurants. Turn first-timers into regulars automatically. Built for Gurgaon, scaling India.">
+<meta property="og:title" content="Kellner — The Regular Maker | Strategic Market Report 2026">
+<meta property="og:description" content="AI-powered customer memory for Indian restaurants. Your best waiter's memory — but it never quits.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- SCROLL PROGRESS BAR -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="mainNav">
+  <div class="nav-inner">
+    <div class="nav-logo">KELLNER</div>
+    <div class="nav-links" id="navLinks">
+      <a href="#need" data-section="need" data-tooltip="Why we exist">🔥 The Burn</a>
+      <a href="#audience" data-section="audience" data-tooltip="Who pays the bills">🎭 The Crew</a>
+      <a href="#gap" data-section="gap" data-tooltip="Holes in the market">🌪️ The Gap</a>
+      <a href="#swot" data-section="swot" data-tooltip="Keep it real">💪 SWOT It</a>
+      <a href="#forces" data-section="forces" data-tooltip="Porter said this">⚔️ 5 Forces</a>
+      <a href="#competitors" data-section="competitors" data-tooltip="They're scared">🕵️ Rivals</a>
+      <a href="#positioning" data-section="positioning" data-tooltip="Own the narrative">🎯 Our Angle</a>
+      <a href="#partners" data-section="partners" data-tooltip="Our squad">🤝 Squad Goals</a>
+      <a href="#campaigns" data-section="campaigns" data-tooltip="How we win streets">🚀 GTM Blitz</a>
+      <a href="#tech" data-section="tech" data-tooltip="Nerds rejoice">⚡ The Stack</a>
+      <a href="#roadmap" data-section="roadmap" data-tooltip="Where this goes">🗺️ The Plan</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+<!-- Mobile Nav Overlay -->
+<div class="nav-overlay" id="navOverlay">
+  <button class="nav-overlay-close" id="navClose">✕</button>
+  <a href="#need" class="nav-overlay-link" onclick="closeNav()">🔥 The Burn</a>
+  <a href="#audience" class="nav-overlay-link" onclick="closeNav()">🎭 The Crew</a>
+  <a href="#gap" class="nav-overlay-link" onclick="closeNav()">🌪️ The Gap</a>
+  <a href="#swot" class="nav-overlay-link" onclick="closeNav()">💪 SWOT It</a>
+  <a href="#forces" class="nav-overlay-link" onclick="closeNav()">⚔️ 5 Forces</a>
+  <a href="#competitors" class="nav-overlay-link" onclick="closeNav()">🕵️ Rivals</a>
+  <a href="#positioning" class="nav-overlay-link" onclick="closeNav()">🎯 Our Angle</a>
+  <a href="#partners" class="nav-overlay-link" onclick="closeNav()">🤝 Squad Goals</a>
+  <a href="#campaigns" class="nav-overlay-link" onclick="closeNav()">🚀 GTM Blitz</a>
+  <a href="#tech" class="nav-overlay-link" onclick="closeNav()">⚡ The Stack</a>
+  <a href="#roadmap" class="nav-overlay-link" onclick="closeNav()">🗺️ The Plan</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <!-- AI Voice Mode Orbs -->
+  <div class="orb-scene">
+    <div class="voice-orb orb-1"></div>
+    <div class="voice-orb orb-2"></div>
+    <div class="voice-orb orb-3"></div>
+    <div class="voice-orb orb-4"></div>
+    <div class="voice-orb orb-core"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">⚡ Strategic Master Report — March 2026 ⚡</div>
+    <h1>Turn First-Timers Into <span class="cycling-word"><span class="word word-1">Regulars.</span><span class="word word-2">Relationships.</span><span class="word word-3">Revenue.</span></span> Automatically.</h1>
+    <p class="hero-sub">AI-powered customer memory for Indian restaurants. Your best waiter's memory — but it never quits. Built for Gurgaon. Scaling India.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num stat-counter" data-target="7.5" data-suffix="M+">0</div><div class="label">Restaurants in India</div></div>
+      <div class="hero-stat"><div class="num stat-counter" data-prefix="₹" data-target="4.2" data-suffix="L Cr">0</div><div class="label">Food Services Market</div></div>
+      <div class="hero-stat"><div class="num stat-counter" data-target="60" data-suffix="-80%">0</div><div class="label">Annual Staff Turnover</div></div>
+      <div class="hero-stat"><div class="num stat-counter" data-target="87" data-suffix="%">0</div><div class="label">Walk-Ins Untracked</div></div>
+    </div>
+    <div class="hero-cta">
+      <a href="#need" class="cta-btn">Let's Get Into It ↓</a>
+      <button class="cta-btn cta-secondary" onclick="openPilotForm()">Book a Pilot Restaurant</button>
+      <span class="cta-hint">11 sections of certified banger insights</span>
+    </div>
+  </div>
+</section>
+
+<!-- HUMOR TOASTS -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- ===== 1. NEED ANALYSIS ===== -->
+<section class="section" id="need">
+  <div class="container">
+    <span class="section-badge badge-amber">Chapter I: The Burn</span>
+    <h2 class="section-title">Why Gurgaon Needs This — Right Now</h2>
+    <p class="section-desc">Five structural failures are bleeding Indian restaurants dry. Not competition. Not food quality. Infrastructure.</p>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="val stat-counter" data-prefix="₹" data-target="2.1" data-suffix="L">0</div><div class="kpi-label">Monthly Revenue Idle Per Restaurant (Lapsed Regulars)</div></div>
+      <div class="kpi"><div class="val stat-counter" data-target="60" data-suffix="-80%">0</div><div class="kpi-label">Annual Staff Turnover in Metros</div></div>
+      <div class="kpi"><div class="val stat-counter" data-target="70" data-suffix="%+">0</div><div class="kpi-label">QR Menu Rejection Rate</div></div>
+      <div class="kpi"><div class="val stat-counter" data-prefix="₹" data-target="250" data-suffix=" Cr">0</div><div class="kpi-label">DPDP Act Penalty Exposure</div></div>
+    </div>
+
+    <div class="card-grid" style="margin-top:36px">
+      <div class="card">
+        <div class="card-icon icon-rose">🧠</div>
+        <h3>Institutional Memory Walks Out</h3>
+        <p>The waiter who knew 200 regulars quits every <span class="highlight">8 months</span>. Every customer starts from zero. This isn't a training problem — it's a <span class="highlight">memory infrastructure</span> problem.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-amber">👻</div>
+        <h3>Invisible Customer Segments</h3>
+        <p><span class="highlight">300-400 lapsed regulars</span> per restaurant who came 3+ times, then disappeared. 40% of discount budget goes to existing regulars who'd come anyway. Zero behavioral intelligence on walk-ins.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-blue">📊</div>
+        <h3>Data Asymmetry Crisis</h3>
+        <p>Zomato/Swiggy have full behavioral data on delivery. Restaurants have <span class="highlight">ZERO behavioral data on walk-ins (60% of revenue)</span>. When platforms change commissions, restaurants have no leverage.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-purple">💔</div>
+        <h3>The Regular Contract is Broken</h3>
+        <p>Post-pandemic, regulars subsidize first-timers from Zomato Gold. They don't complain — they just <span class="highlight">stop coming</span>. Silent churn of the disappointed regular is the invisible killer.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-emerald">⚖️</div>
+        <h3>DPDP Compliance Window</h3>
+        <p>DPDP Act 2023 created an <span class="highlight">18-24 month first-mover window</span>. POS vendors won't pivot to become AI + compliance companies. Capture 500+ restaurants before they wake up.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon icon-cyan">🔄</div>
+        <h3>Loyalty ≠ Relationship</h3>
+        <p>Existing loyalty: "Sharma visited 5 times, spent ₹3,600." What operators need: <span class="highlight">"Sharma is vegetarian, allergic to nuts, prefers window seating, likely churning."</span></p>
+      </div>
+    </div>
+
+    <div class="chart-row" style="margin-top:40px">
+      <div class="chart-wrap">
+        <h4>Revenue Channel Visibility Gap</h4>
+        <div class="chart-canvas-wrap"><canvas id="marketChart"></canvas></div>
+      </div>
+      <div class="chart-wrap">
+        <h4>Monthly Revenue Leakage Per Restaurant (₹)</h4>
+        <div class="chart-canvas-wrap"><canvas id="revenueLeakChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:32px">
+      <p><strong>The Core Insight:</strong> Data-integrated restaurants earn <strong>₹72L–₹1.17Cr incremental revenue per location</strong> annually — not from new customers, but from behavior-driven retention of existing ones.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. TARGET AUDIENCE & PERSONALITY MAPPING ===== -->
+<section class="section" id="audience">
+  <div class="container">
+    <span class="section-badge badge-purple">The Crew</span>
+    <h2 class="section-title">Who's Buying First — And Why</h2>
+    <p class="section-desc">Three distinct buyer personas form the first 100 customers. Each has different triggers, fears, and close moments.</p>
+
+    <!-- Persona visual replaced with data orbs -->
+    <div class="persona-orbs">
+      <div class="p-orb" style="--c:#FF4500"><span>40%</span><small>Chain Ops</small></div>
+      <div class="p-orb" style="--c:#9D00FF"><span>30%</span><small>Fine-Dine</small></div>
+      <div class="p-orb" style="--c:#00FFFF"><span>30%</span><small>QSR</small></div>
+    </div>
+
+    <div class="chart-row" style="margin-top:32px">
+      <div class="chart-wrap">
+        <h4>First-100 Customer Persona Distribution</h4>
+        <div class="chart-canvas-wrap"><canvas id="personaChart"></canvas></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <div class="card" style="border-left:3px solid var(--accent-amber)">
+          <h3>Persona A: 2nd-Gen Chain Operator <span style="font-size:0.75rem;color:var(--accent-amber)">(40%)</span></h3>
+          <p><strong>Profile:</strong> Age 38, MBA, 3-5 locations, ₹8-12Cr revenue<br>
+          <strong>Psychology:</strong> Wants to prove tech works without killing the soul dad built<br>
+          <strong>Close Trigger:</strong> <em>"Dad, we identified 47 drifting regulars. Brought 12 back. ₹38K recovered."</em></p>
+        </div>
+        <div class="card" style="border-left:3px solid var(--accent-purple)">
+          <h3>Persona B: Fine-Dining Owner <span style="font-size:0.75rem;color:var(--accent-purple)">(30%)</span></h3>
+          <p><strong>Profile:</strong> Age 45, ex-finance, South Delhi/Bandra, ₹4-6Cr revenue<br>
+          <strong>Psychology:</strong> Sees self as curator. Adopts tech ONLY if invisible or prestige-enhancing<br>
+          <strong>Close Trigger:</strong> <em>"This is how Michelin-starred restaurants remember guests."</em></p>
+        </div>
+        <div class="card" style="border-left:3px solid var(--accent-cyan)">
+          <h3>Persona C: QSR Franchise Operator <span style="font-size:0.75rem;color:var(--accent-cyan)">(30%)</span></h3>
+          <p><strong>Profile:</strong> Age 32-40, CA, 8-12 franchise locations, ₹15-25Cr revenue<br>
+          <strong>Psychology:</strong> Pure ROI. Tests aggressively. Needs proof in 30 days<br>
+          <strong>Close Trigger:</strong> <em>"Delivery: 100% customer data. Dine-in: 0%. That's 60% of revenue with zero intelligence."</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Personality Mapping -->
+    <h3 style="margin-top:48px;font-size:1.3rem;font-weight:700;">Personality & Behavioral Mapping</h3>
+    <div class="card-grid" style="margin-top:20px">
+      <div class="card">
+        <h3>🎯 Decision Style</h3>
+        <div class="stat-bar-group"><div class="stat-bar-label"><span>Data-Driven</span><span>Persona A: 65%</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-amber" data-width="65%" style="width:0"></div></div></div>
+        <div class="stat-bar-group"><div class="stat-bar-label"><span>Aspiration-Driven</span><span>Persona B: 80%</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-purple" data-width="80%" style="width:0"></div></div></div>
+        <div class="stat-bar-group"><div class="stat-bar-label"><span>ROI-Driven</span><span>Persona C: 90%</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-emerald" data-width="90%" style="width:0"></div></div></div>
+      </div>
+      <div class="card">
+        <h3>🛡️ Top Purchase Fear</h3>
+        <div class="stat-bar-group"><div class="stat-bar-label"><span>Tech Abandonment</span><span>72%</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-rose" data-width="72%" style="width:0"></div></div></div>
+        <div class="stat-bar-group"><div class="stat-bar-label"><span>Staff Sabotage</span><span>68%</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-amber" data-width="68%" style="width:0"></div></div></div>
+        <div class="stat-bar-group"><div class="stat-bar-label"><span>DPDP Liability</span><span>55%</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-blue" data-width="55%" style="width:0"></div></div></div>
+      </div>
+      <div class="card">
+        <h3>📱 Tech Comfort Level</h3>
+        <div class="stat-bar-group"><div class="stat-bar-label"><span>Persona A (2nd Gen)</span><span>High</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-emerald" data-width="82%" style="width:0"></div></div></div>
+        <div class="stat-bar-group"><div class="stat-bar-label"><span>Persona B (Fine-Dine)</span><span>Medium</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-amber" data-width="55%" style="width:0"></div></div></div>
+        <div class="stat-bar-group"><div class="stat-bar-label"><span>Persona C (QSR)</span><span>High</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-emerald" data-width="78%" style="width:0"></div></div></div>
+      </div>
+    </div>
+
+    <!-- Customer Psychology -->
+    <h3 style="margin-top:48px;font-size:1.3rem;font-weight:700;">Customer Emotional Journey in a Restaurant Visit</h3>
+    <div class="card-grid card-grid-3" style="margin-top:20px">
+      <div class="card"><h3>🚪 Arrival (0-3 min)</h3><p>Status anxiety. Being remembered by name <span class="highlight">drops anxiety 70%</span>. AI identifies, HUMAN must greet.</p></div>
+      <div class="card"><h3>📋 Menu (8-20 min)</h3><p>Decision fatigue + performance anxiety. <span class="highlight">"Last time you loved paneer tikka"</span> = permission-based familiarity.</p></div>
+      <div class="card"><h3>🤝 Ordering (20-25 min)</h3><p>Trust transfer. Customization = trust test. AI whispers to waiter <span class="highlight">"customer prefers low spice"</span>.</p></div>
+      <div class="card"><h3>⏳ Waiting (25-45 min)</h3><p>Expectation management. QR menu = phone is both menu AND distraction = cognitive overload.</p></div>
+      <div class="card"><h3>🍽️ Eating (45-70 min)</h3><p><span class="highlight">80% of satisfaction = conversation quality</span>, not food quality. Food is backdrop.</p></div>
+      <div class="card"><h3>💳 Payment (70-80 min)</h3><p>The resentment spike. Smooth payment = "I'll come back." Awkward payment = <span class="highlight">"Maybe not."</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. GAP ANALYSIS ===== -->
+<section class="section" id="gap">
+  <div class="container">
+    <span class="section-badge badge-emerald">The Vibe Check (GAP)</span>
+    <h2 class="section-title">Where the Market is Lacking</h2>
+    <p class="section-desc">Critical gaps between what restaurants need and what current solutions deliver — the exact white space Kellner fills.</p>
+
+    <div class="gap-item"><div class="gap-labels"><span class="gap-label">Customer Memory & Recognition</span><span class="gap-values">Current: 10% → Target: 85%</span></div><div class="gap-bar-track"><div class="gap-current" style="width:10%"></div><div class="gap-target" style="width:75%"></div></div></div>
+    <div class="gap-item"><div class="gap-labels"><span class="gap-label">Walk-In Behavioral Intelligence</span><span class="gap-values">Current: 5% → Target: 80%</span></div><div class="gap-bar-track"><div class="gap-current" style="width:5%"></div><div class="gap-target" style="width:75%"></div></div></div>
+    <div class="gap-item"><div class="gap-labels"><span class="gap-label">Personalized Dining Experience</span><span class="gap-values">Current: 15% → Target: 75%</span></div><div class="gap-bar-track"><div class="gap-current" style="width:15%"></div><div class="gap-target" style="width:60%"></div></div></div>
+    <div class="gap-item"><div class="gap-labels"><span class="gap-label">DPDP Compliance Readiness</span><span class="gap-values">Current: 8% → Target: 95%</span></div><div class="gap-bar-track"><div class="gap-current" style="width:8%"></div><div class="gap-target" style="width:87%"></div></div></div>
+    <div class="gap-item"><div class="gap-labels"><span class="gap-label">Churn Prediction / Lapsed Recovery</span><span class="gap-values">Current: 0% → Target: 70%</span></div><div class="gap-bar-track"><div class="gap-current" style="width:0%"></div><div class="gap-target" style="width:70%"></div></div></div>
+    <div class="gap-item"><div class="gap-labels"><span class="gap-label">Data Ownership (vs Platforms)</span><span class="gap-values">Current: 12% → Target: 90%</span></div><div class="gap-bar-track"><div class="gap-current" style="width:12%"></div><div class="gap-target" style="width:78%"></div></div></div>
+
+    <div class="callout callout-blue" style="margin-top:32px">
+      <p><strong>Key Finding:</strong> No existing product addresses <strong>behavioral intelligence for walk-in customers</strong>. POS tracks transactions. Loyalty tracks points. Delivery platforms track orders. <strong>Nobody tracks relationship.</strong> This is the #1 gap and the core value proposition of Kellner.</p>
+    </div>
+
+    <div class="card-grid" style="margin-top:32px">
+      <div class="card">
+        <h3>Positioning Gap</h3>
+        <p>Zero products position as <span class="highlight">"preserving relationship memory"</span>. Everyone sells efficiency or analytics. Nobody sells "your best waiter's memory, but it never quits."</p>
+      </div>
+      <div class="card">
+        <h3>Compliance Gap</h3>
+        <p>DPDP Act created ₹250Cr penalty liability. <span class="highlight">POS vendors like Petpooja are infrastructure players focused on billing reliability — as they should be. DPDP compliance for AI customer memory is a different domain entirely.</span> First compliant AI solution wins the window.</p>
+      </div>
+      <div class="card">
+        <h3>Experience Gap</h3>
+        <p>Indians rejected QR menus (70%+) because they transfer control. The gap: <span class="highlight">feeling of being attended to while giving operators efficiency of automation</span>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. SWOT ANALYSIS ===== -->
+<section class="section" id="swot">
+  <div class="container">
+    <span class="section-badge badge-rose">The Flex & The Flaws</span>
+    <h2 class="section-title">Strategic Vibe Assessment</h2>
+    <p class="section-desc">Internal strengths & weaknesses, external opportunities & threats for Kellner in the Indian restaurant market.</p>
+
+    <div class="analysis-grid">
+      <div class="analysis-box swot-s">
+        <h3>💪 Strengths</h3>
+        <ul>
+          <li>First-mover in "relationship memory" category — no direct competitor</li>
+          <li>AI-powered behavioral data moat compounds over time</li>
+          <li>Built-in DPDP compliance — legal advantage over legacy players</li>
+          <li>Local-first architecture — works during WiFi failures</li>
+          <li>POS-agnostic — integrates with Petpooja, Posist, and others</li>
+          <li>Positioned as waiter augmentation, not replacement — low resistance</li>
+          <li>"Regular Maker" positioning has universal emotional resonance</li>
+        </ul>
+      </div>
+      <div class="analysis-box swot-w">
+        <h3>⚠️ Weaknesses</h3>
+        <ul>
+          <li>New entrant — zero brand recognition or trust baseline</li>
+          <li>Deep Petpooja integration is a strength, but single-POS dependency requires CSV fallback as safety net during API downtime</li>
+          <li>Integration depth limited to Petpooja at launch — Posist and UrbanPiper integrations needed by Month 6 to unlock QSR franchise segment</li>
+          <li>High-touch support model risks founder burnout at scale</li>
+          <li>Data quality dependent on waiter discipline (entry errors)</li>
+          <li>Limited funding runway to survive until product-market fit</li>
+          <li>Need 12-month retention proof before enterprise credibility</li>
+        </ul>
+      </div>
+      <div class="analysis-box swot-o">
+        <h3>🚀 Opportunities</h3>
+        <ul>
+          <li>DPDP Act created 18-24 month regulatory timing window</li>
+          <li>NRAI's fight against Zomato data control = ready market for independence</li>
+          <li>150+ Petpooja resellers as instant distribution channel — each earns ₹20-40K/month recurring by simply adding Kellner to their existing restaurant visits</li>
+          <li>100M+ Indian restaurant walk-ins generate zero behavioral data today</li>
+          <li>Cross-selling: WhatsApp automation, supplier targeting, benchmarking data</li>
+          <li>Network effect: customers recognized across restaurant network</li>
+          <li>Trained waiters who switch restaurants become inadvertent salespeople</li>
+        </ul>
+      </div>
+      <div class="analysis-box swot-t">
+        <h3>🔥 Threats</h3>
+        <ul>
+          <li>Zomato/Swiggy launching dine-in AI within 12-18 months — the real existential threat</li>
+          <li>Restaurant reluctance — burned by past tech vendors who shut down</li>
+          <li>Staff sabotage killing adoption at 60% of restaurants</li>
+          <li>Price commoditization if POS vendors bundle free versions</li>
+          <li>Regulatory changes tightening AI/data requirements further</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. FIVE FORCES ===== -->
+<section class="section" id="forces">
+  <div class="container">
+    <span class="section-badge badge-cyan">Porter's Five Forces</span>
+    <h2 class="section-title">Industry Competitive Dynamics</h2>
+    <p class="section-desc">Analysis of competitive forces shaping the Indian restaurant-tech intelligence space.</p>
+
+    <div class="forces-grid">
+      <div class="force-card force-top">
+        <h4>⬆️ Threat of New Entrants</h4>
+        <div class="force-level level-med">MEDIUM</div>
+        <p>Low capital barrier, but behavioral data moat + reseller lock-in create switching costs after 12 months. AI accuracy gap insurmountable for late entrants.</p>
+      </div>
+      <div class="force-card force-left">
+        <h4>⬅️ Supplier Power</h4>
+        <div class="force-level level-med">MANAGED</div>
+        <p>Petpooja is the primary integration partner, not a threat — they enable Kellner's reach into 1L+ restaurants. Supplier power is managed by maintaining a robust CSV fallback and building Posist/UrbanPiper integrations by Month 6.</p>
+      </div>
+      <div class="force-center">
+        <h3>🏪 Industry Rivalry<br><span style="font-size:0.8rem;color:var(--text-secondary)">LOW (Currently)</span></h3>
+      </div>
+      <div class="force-card force-right">
+        <h4>➡️ Buyer Power</h4>
+        <div class="force-level level-med">MEDIUM</div>
+        <p>Restaurants price-sensitive (₹5K/mo ceiling), but sticky once regulars data accumulated. 12-month data = high switching cost.</p>
+      </div>
+      <div class="force-card force-bottom">
+        <h4>⬇️ Substitute Threats</h4>
+        <div class="force-level level-high">HIGH</div>
+        <p>Zomato dine-in AI, POS basic features, manual waiter memory, traditional loyalty programs. Counter: no substitute combines AI + compliance + dine-in focus.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. COMPETITOR ANALYSIS ===== -->
+<section class="section" id="competitors">
+  <div class="container">
+    <span class="section-badge badge-rose">Competitor Analysis</span>
+    <h2 class="section-title">Competitive Landscape Matrix</h2>
+    <p class="section-desc">Kellner vs existing players across the Indian restaurant-tech ecosystem. No one competes directly in "relationship memory."</p>
+
+    <div class="chart-wrap">
+      <h4>Feature Capability Comparison (Radar)</h4>
+      <div class="chart-canvas-wrap" style="max-height:400px"><canvas id="competitorRadar"></canvas></div>
+    </div>
+
+    <div style="overflow-x:auto;margin-top:32px;">
+      <table class="comp-table">
+        <thead>
+          <tr><th>Capability</th><th class="highlight-col">Kellner</th><th>Manual / Status Quo</th><th>Posist</th><th>Zomato Dine-in</th><th>Loyalty Programs</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Customer Memory</td><td class="check highlight-col">✓ AI-Powered</td><td class="cross">✗ Waiter's Head</td><td class="cross">✗ None</td><td class="partial">◐ Basic</td><td class="cross">✗ Points Only</td></tr>
+          <tr><td>Behavioral Intelligence</td><td class="check highlight-col">✓ Full Profile</td><td class="cross">✗ Gut Feel Only</td><td class="cross">✗ Transactions</td><td class="partial">◐ Delivery Only</td><td class="cross">✗ None</td></tr>
+          <tr><td>DPDP Compliance</td><td class="check highlight-col">✓ Built-In</td><td class="cross">✗ Unaware</td><td class="cross">✗ Not Addressed</td><td class="partial">◐ Partial</td><td class="cross">✗ None</td></tr>
+          <tr><td>Walk-In Tracking</td><td class="check highlight-col">✓ Core Feature</td><td class="cross">✗ None</td><td class="cross">✗ Bills Only</td><td class="cross">✗ Delivery Focus</td><td class="partial">◐ Manual</td></tr>
+          <tr><td>Offline Mode</td><td class="check highlight-col">✓ Local-First</td><td class="check">✓ Always Works (human)</td><td class="partial">◐ Limited</td><td class="cross">✗ Cloud Only</td><td class="cross">✗ Cloud Only</td></tr>
+          <tr><td>Churn Prediction</td><td class="check highlight-col">✓ AI Alerts</td><td class="cross">✗ None</td><td class="cross">✗ None</td><td class="cross">✗ None</td><td class="cross">✗ None</td></tr>
+          <tr><td>Data Portability</td><td class="check highlight-col">✓ Full Export</td><td class="cross">✗ None</td><td class="partial">◐ CSV</td><td class="cross">✗ Locked</td><td class="partial">◐ Limited</td></tr>
+          <tr><td>Staff Augmentation</td><td class="check highlight-col">✓ Waiter iPad</td><td class="cross">✗ None</td><td class="cross">✗ Billing Only</td><td class="cross">✗ N/A</td><td class="cross">✗ None</td></tr>
+          <tr><td>Price (Monthly)</td><td class="highlight-col">₹2,999</td><td>₹0 (but ₹2.1L/mo in lost revenue)</td><td>₹800-1,500</td><td>Commission %</td><td>₹1,000-3,000</td></tr>
+          <tr><td>Core DNA</td><td class="highlight-col"><strong>Relationship</strong></td><td>Tradition</td><td>Ops</td><td>Delivery</td><td>Transactions</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:48px;font-size:1.2rem">🤝 Why Petpooja POWERS This — Not Fights It</h3>
+    <div class="card-grid card-grid-3" style="margin-top:16px">
+      <div class="card"><h3>🔗 Built On Top, Not Against</h3><p>Petpooja handles billing. Kellner handles memory. These are different layers of the restaurant stack — like how Shopify handles checkout and Klaviyo handles customer retention. <span class="highlight">We don't compete. We complete.</span></p></div>
+      <div class="card"><h3>📡 Their Network is Our Distribution</h3><p>Petpooja has 150+ active resellers visiting restaurants monthly. They already have the trust, the access, and the relationship. Kellner gives them a <span class="highlight">high-margin product to upsell</span>. 20% lifetime revenue share. Zero conflict with their core billing business.</p></div>
+      <div class="card"><h3>🧩 The Gap They Left Open — On Purpose</h3><p>Petpooja is a POS infrastructure company. Building AI relationship memory would require ML teams, DPDP compliance expertise, and a completely different product mindset. <span class="highlight">That gap isn't an oversight — it's an opportunity.</span> Kellner was built to fill exactly that layer.</p></div>
+    </div>
+
+    <div class="callout" style="margin-top:32px">
+      <p><strong style="color:var(--accent-primary)">Kellner + Petpooja = the complete restaurant intelligence stack.</strong> Petpooja knows every transaction. Kellner knows every relationship. Together, restaurants finally have the full picture.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. PRODUCT POSITIONING ===== -->
+<section class="section" id="positioning">
+  <div class="container">
+    <span class="section-badge badge-amber">Product Positioning</span>
+    <h2 class="section-title">"The Regular Maker" — Why This Wins</h2>
+    <p class="section-desc">Core Claim: <strong>"Turn first-timers into regulars in 3 visits. Guaranteed."</strong></p>
+
+    <div class="card-grid" style="margin-top:20px">
+      <div class="card"><h3>🎯 Universal Resonance</h3><p>Every restaurant owner — dhaba to 5-star — obsesses over regulars. It's not a tech problem, it's a <span class="highlight">soul problem</span>. "Regular Maker" speaks every owner's language.</p></div>
+      <div class="card"><h3>📏 Measurable Promise</h3><p>"3 visits" is testable, fast enough to see in Month 1-2, aligned with natural customer journey: <span class="highlight">trial → preference → habit</span>.</p></div>
+      <div class="card"><h3>🌉 Bridges Tech & Tradition</h3><p>Appeals to legacy operators (<em>"this is how my father built this"</em>) AND modern operators (<em>"but systematically, not accidentally"</em>).</p></div>
+      <div class="card"><h3>🗣️ Viral Testimony</h3><p>"I used Kellner and now have <span class="highlight">40% more regulars</span>" = believable, social-proof-worthy. Other owners want that.</p></div>
+    </div>
+
+    <div class="callout" style="margin-top:32px">
+      <p><strong>Brand Voice:</strong> Not "AI-powered customer intelligence platform" (corporate, cold). But <strong>"We help restaurants do what great restaurants have always done — create regulars — but systematically instead of by accident"</strong> (warm, practical, aspirational).</p>
+    </div>
+
+    <h3 style="margin-top:36px;font-size:1.1rem">Feature Language Reframes</h3>
+    <div style="overflow-x:auto;margin-top:16px">
+      <table class="comp-table">
+        <thead><tr><th>❌ Tech-Speak</th><th>✅ Regular Maker Language</th></tr></thead>
+        <tbody>
+          <tr><td>Customer identity recognition</td><td><strong>Regular identification</strong></td></tr>
+          <tr><td>Preference memory</td><td><strong>Remember what regulars love</strong></td></tr>
+          <tr><td>Behavioral segmentation</td><td><strong>Regular vs at-risk customers</strong></td></tr>
+          <tr><td>Churn prediction</td><td><strong>Lapsed regular recovery</strong></td></tr>
+          <tr><td>Personalized recommendations</td><td><strong>Their usual, perfected</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="chart-wrap" style="margin-top:32px">
+      <h4>Customer Visit Conversion: Without vs With Kellner</h4>
+      <div class="chart-canvas-wrap"><canvas id="funnelChart"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. PRICING & FEATURES (REMOVED) ===== -->
+<!-- ===== 9. PARTNERS & PROMOTERS ===== -->
+<section class="section" id="partners">
+  <div class="container">
+    <span class="section-badge badge-blue">Partners & Promoters</span>
+    <h2 class="section-title">Distribution & Partnership Strategy</h2>
+    <p class="section-desc">Scalable distribution through existing reseller networks — not expensive direct sales teams.</p>
+
+    <div class="card-grid">
+      <div class="card" style="border-left:3px solid var(--accent-amber)">
+        <div class="card-icon icon-amber">🤝</div>
+        <h3>Petpooja Reseller Network (Primary)</h3>
+        <p><strong>150+ independent operators</strong> covering 50-200 restaurants each. Already trusted by restaurants for POS support. They sell Petpooja for billing — now they can sell Kellner for relationships. <span class="highlight">Two tools. One visit. Double the revenue.</span></p>
+        <p style="margin-top:12px;font-size:0.85rem"><strong>Reseller Economics:</strong> 10 restaurants = ₹33K upfront + ₹6K/mo recurring. 50 restaurants = ₹1.65L upfront + ₹30K/mo recurring.</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--accent-blue)">
+        <div class="card-icon icon-blue">🏛️</div>
+        <h3>NRAI State Chapters (Month 6+)</h3>
+        <p>Delhi-NCR chapter: <strong>2,500+ members</strong>. Monthly vendor pitch sessions. Position: <em>"NRAI fought Zomato over data. This gives YOU ownership."</em></p>
+        <p style="margin-top:12px;font-size:0.85rem"><strong>Offer:</strong> 20% discount for NRAI members. Speaking slots at monthly events.</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--accent-emerald)">
+        <div class="card-icon icon-emerald">📱</div>
+        <h3>Word-of-Mouth Flywheel</h3>
+        <p><strong>4 organic triggers:</strong> Visible hardware at competitor, WhatsApp group social proof, staff movement (trained waiters = inadvertent salespeople), customer expectation transfer.</p>
+        <p style="margin-top:12px;font-size:0.85rem"><strong>Network Incentive:</strong> "Your regulars recognized at ANY restaurant in network. Refer another restaurant, cross-location recognition activates."</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:40px;font-size:1.15rem">Reseller Activation Timeline</h3>
+    <div class="timeline" style="margin-top:24px">
+      <div class="timeline-item"><div class="timeline-dot dot-1">1</div><h4>Week 1-2: Identify Top 20 NCR Resellers</h4><p>LinkedIn search: "Petpooja partner NCR." Map reseller territories to Gurugram beachhead.</p></div>
+      <div class="timeline-item"><div class="timeline-dot dot-2">2</div><h4>Week 3-4: Demo & Sign 5 Partners</h4><p>"AI customer memory integrates with Petpooja. 20% lifetime revenue share. 15-min demo?" Sign 5 active resellers.</p></div>
+      <div class="timeline-item"><div class="timeline-dot dot-3">3</div><h4>Week 5-6: Co-Visit Restaurants</h4><p>Co-visit 3 restaurants with each reseller. You demo, they earn credibility and trust with their existing customers.</p></div>
+      <div class="timeline-item"><div class="timeline-dot dot-4">4</div><h4>Week 7+: Independent Sales</h4><p>Resellers sell independently. 5 resellers × 3-4 restaurants/month = 15-20 new/month = target 100 in 5-6 months.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. CAMPAIGNS ===== -->
+<section class="section" id="campaigns">
+  <div class="container">
+    <span class="section-badge badge-purple">Go-to-Market Campaigns</span>
+    <h2 class="section-title">Launch & Growth Campaigns</h2>
+    <p class="section-desc">Hyper-local, cluster-based campaigns targeting Gurugram Sector 29 + Cyber Hub (2.5km radius) expanding outward.</p>
+
+    <div class="campaign-card"><div class="campaign-num">01</div><div><h4>The "Raju's Memory" Door-to-Door Campaign</h4><p>In-restaurant, off-peak (3pm), 1-on-1 with owner. Diagnose the invisible problem: "How many walk-ins become regulars? Petpooja doesn't tell you." Demo on tablet. Close with: "30 days. If you're not seeing more regulars, full refund."</p><div class="campaign-tag">Week 1-4 · Founder-Led · 3 Free Pilots</div></div></div>
+    <div class="campaign-card"><div class="campaign-num">02</div><div><h4>Pilot Referral Chain</h4><p>Ask each pilot: "Who's the owner you RESPECT most in your area?" Get warm intro with PILOT DATA: "Ramesh's restaurant saw this in 4 weeks. Dashboard here." Converts trust, not cold leads.</p><div class="campaign-tag">Week 5-8 · Warm Intros · 4 Paid Customers</div></div></div>
+    <div class="campaign-card"><div class="campaign-num">03</div><div><h4>Cluster FOMO Campaign</h4><p>Map all restaurants within 2km. Visit competitors: "Working with Chai Point across street. They're remembering regulars now." Create competitive anxiety. "Three restaurants in Sector 29 now using this."</p><div class="campaign-tag">Week 9-12 · Local Density · 3 Customers</div></div></div>
+    <div class="campaign-card"><div class="campaign-num">04</div><div><h4>WhatsApp Group Seeding</h4><p>"Sector 29 Restaurant Owners Association" (40-50 members). Ask first customers to post: "Trying customer memory system, early results interesting." Within 24 hours, 5-8 owners DM them.</p><div class="campaign-tag">Month 2+ · Peer Social Proof · Organic Leads</div></div></div>
+    <div class="campaign-card"><div class="campaign-num">05</div><div><h4>Reseller Network Blitz</h4><p>5 active resellers, each equipped with demo tablet + 1-pager + pricing calculator + pilot case studies. Co-visit first 3 restaurants, then independent. 15-20 new restaurants/month.</p><div class="campaign-tag">Month 3-6 · Scaled Distribution · 100 Restaurants</div></div></div>
+    <div class="campaign-card"><div class="campaign-num">06</div><div><h4>NRAI Chapter Events</h4><p>Speak at monthly vendor pitch session. Position as anti-Zomato data ownership play. 20% member discount. Build credibility through association endorsement.</p><div class="campaign-tag">Month 6-12 · Industry Credibility · Scale</div></div></div>
+
+    <div class="chart-wrap" style="margin-top:32px">
+      <h4>Restaurant Acquisition Timeline (Projected)</h4>
+      <div class="chart-canvas-wrap"><canvas id="gtmChart"></canvas></div>
+    </div>
+
+    <div class="callout" style="margin-top:24px">
+      <p><strong>Beachhead Focus:</strong> Gurugram Sector 29 + Cyber Hub → 40+ restaurants in walking distance. Mix of chains + independents. Petpooja penetration 70%+. Can visit any restaurant in 10 minutes. Month 1-2: Sector 29. Month 3: Cyber Hub. Month 4: Sector 18. Month 5-6: CP/Hauz Khas.</p>
+    </div>
+
+    <div style="text-align:center;margin-top:32px">
+      <button class="form-submit" style="max-width:400px;margin:0 auto" onclick="openPilotForm()">🚀 JOIN THE SECTOR 29 PILOT BATCH</button>
+      <p style="font-size:0.8rem;color:var(--text-muted);margin-top:12px">Only 3 spots remaining for April 2026</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 11. TECHNICAL FEASIBILITY (20%) ===== -->
+<section class="section" id="tech">
+  <div class="container">
+    <span class="section-badge badge-cyan">Technical Architecture</span>
+    <h2 class="section-title">Built for Reliability, Not Just Innovation</h2>
+    <p class="section-desc">Local-first architecture that works even when WiFi doesn't. Three critical design decisions that prevent churn.</p>
+
+    <div class="card-grid card-grid-3">
+      <div class="card"><div class="card-icon icon-emerald">📶</div><h3>Local-First Architecture</h3><p>Top 500 regulars cached locally. Phone lookup: <span class="highlight">device-first (instant), cloud-second</span>. AI recommendations pre-computed during off-peak. Works during dinner rush WiFi collapse.</p></div>
+      <div class="card"><div class="card-icon icon-blue">🔗</div><h3>Multi-POS Integration</h3><p><strong>Primary:</strong> Petpooja API (real-time sync of order history, table data, customer phone numbers). <strong>Secondary:</strong> Posist API (Month 6). <strong>Emergency Fallback:</strong> Manual CSV upload. Auto health-check every 2 hours. 3 failures = auto-email with CSV upload link. <span class="highlight">Never leaves a restaurant stuck.</span></p></div>
+      <div class="card"><div class="card-icon icon-amber">🔢</div><h3>Smart Fuzzy Matching</h3><p>Entered 8971234567, but 9871234567 exists? <span class="highlight">"Similar number found: Rahul Sharma, last visit 3 days. Same customer?"</span> Catches 80% of data entry errors in real-time.</p></div>
+    </div>
+
+    <h3 style="margin-top:36px;font-size:1.1rem">Offline Trust Indicators</h3>
+    <div class="card-grid card-grid-3" style="margin-top:16px">
+      <div class="card" style="text-align:center"><div style="font-size:2rem;margin-bottom:8px">✅</div><h3 style="color:var(--accent-emerald);font-size:0.9rem">Synced 2 mins ago</h3><p style="font-size:0.82rem">All data current. Full AI features active.</p></div>
+      <div class="card" style="text-align:center"><div style="font-size:2rem;margin-bottom:8px">⚠️</div><h3 style="color:var(--accent-amber);font-size:0.9rem">Syncing...</h3><p style="font-size:0.82rem">Background sync in progress. Cached data available.</p></div>
+      <div class="card" style="text-align:center"><div style="font-size:2rem;margin-bottom:8px">❌</div><h3 style="color:var(--accent-rose);font-size:0.9rem">Offline — Last sync 3h ago</h3><p style="font-size:0.82rem">Last-known data displayed. Orders saved locally.</p></div>
+    </div>
+
+    <div class="callout callout-blue" style="margin-top:24px">
+      <p><strong>Day 1 Petpooja integration:</strong> order data sync (read-only) to pull visit history + phone numbers. That's it. No complex write integrations, no risk of corrupting billing data. Petpooja does billing. Kellner reads it and builds the relationship layer on top.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 12. STRATEGIC ROADMAP ===== -->
+<section class="section" id="roadmap">
+  <div class="container">
+    <span class="section-badge badge-amber">Strategic Roadmap</span>
+    <h2 class="section-title">18-Month Growth Trajectory</h2>
+    <p class="section-desc">From 3 pilots to 500 restaurants. Data moat, reseller lock-in, and knowledge compounding make the lead insurmountable.</p>
+
+    <div class="chart-wrap">
+      <h4>Restaurant Count & Monthly Recurring Revenue Projection</h4>
+      <div class="chart-canvas-wrap"><canvas id="growthChart"></canvas></div>
+    </div>
+
+    <h3 style="margin-top:40px;font-size:1.2rem">Four Compounding Moats</h3>
+    <div class="card-grid" style="margin-top:16px">
+      <div class="card"><div class="card-icon icon-amber">📊</div><h3>Behavioral Data Moat</h3><p>500 restaurants × 18 months = <span class="highlight">10M visits, 150M data points</span>. AI 30-40% more accurate than any new entrant. Edge cases understood.</p></div>
+      <div class="card"><div class="card-icon icon-blue">🏪</div><h3>Reseller Network Lock-In</h3><p>50 resellers earning ₹20-40K/month. <span class="highlight">Switching = retrain + lose income</span>. Distribution captured, not just customers.</p></div>
+      <div class="card"><div class="card-icon icon-emerald">🧠</div><h3>Ops Knowledge Moat</h3><p>How waiters use tablets one-handed during rush. WiFi fails from microwave interference. <span class="highlight">Can't be written or copied.</span></p></div>
+      <div class="card"><div class="card-icon icon-purple">📋</div><h3>Customer Success Playbook</h3><p>Week 2 = frustration point → proactive call. 28 days = optimal win-back timing. <span class="highlight">30-40% better retention</span> than competitors starting cold.</p></div>
+    </div>
+
+    <h3 style="margin-top:40px;font-size:1.2rem">60-Day Validation Gates (Pass/Fail)</h3>
+    <div class="card-grid card-grid-3" style="margin-top:16px">
+      <div class="card"><h3>Staff Adoption</h3><div class="stat-bar-group"><div class="stat-bar-label"><span>Target</span><span style="color:var(--accent-emerald)">70%+</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-emerald" data-width="70%" style="width:0"></div></div></div><p style="font-size:0.82rem;color:var(--text-muted)">Waiters actively using within 30 days</p></div>
+      <div class="card"><h3>Data Quality</h3><div class="stat-bar-group"><div class="stat-bar-label"><span>Target</span><span style="color:var(--accent-emerald)">85%+</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-emerald" data-width="85%" style="width:0"></div></div></div><p style="font-size:0.82rem;color:var(--text-muted)">Accurate customer records per audit</p></div>
+      <div class="card"><h3>Recognition Accuracy</h3><div class="stat-bar-group"><div class="stat-bar-label"><span>Target</span><span style="color:var(--accent-emerald)">80%+</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-emerald" data-width="80%" style="width:0"></div></div></div><p style="font-size:0.82rem;color:var(--text-muted)">Regulars correctly identified by system</p></div>
+      <div class="card"><h3>Revenue Impact</h3><div class="stat-bar-group"><div class="stat-bar-label"><span>Target</span><span style="color:var(--accent-emerald)">10%+</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-amber" data-width="50%" style="width:0"></div></div></div><p style="font-size:0.82rem;color:var(--text-muted)">1 restaurant shows metric improvement by Day 60</p></div>
+      <div class="card"><h3>Support Efficiency</h3><div class="stat-bar-group"><div class="stat-bar-label"><span>Target</span><span style="color:var(--accent-emerald)">&lt;2 hrs/mo</span></div><div class="stat-bar-track"><div class="stat-bar-fill fill-blue" data-width="40%" style="width:0"></div></div></div><p style="font-size:0.82rem;color:var(--text-muted)">Founder support time per restaurant</p></div>
+      <div class="card" style="display:flex;align-items:center;justify-content:center;text-align:center;border-color:rgba(245,158,11,0.3)">
+        <div><div style="font-size:2.5rem;margin-bottom:8px">🚦</div><p style="font-size:0.95rem;font-weight:700;color:var(--accent-amber)">All 5 pass → Scale<br>Any fail → Fix first</p></div>
+      </div>
+    </div>
+
+    <div class="callout callout-rose" style="margin-top:32px">
+      <p><strong>The 90-Day Truth:</strong> These 90 days are not about perfection. They're about validation — Can this product create measurable value for real restaurants with real constraints? <strong>Everything else is noise.</strong></p>
+    </div>
+
+    <div style="text-align:center;margin-top:40px;padding:40px;background:rgba(57,255,20,0.03);border:1px dashed rgba(57,255,20,0.3);border-radius:16px">
+      <h3 style="font-family:var(--font-heading);font-size:1.5rem;color:#fff;margin-bottom:12px">Ready to build the future of Indian Restaurants?</h3>
+      <p style="color:var(--text-muted);margin-bottom:24px;max-width:500px;margin-left:auto;margin-right:auto">We're looking for early-believer restaurants in Gurgaon to lead the relationship revolution.</p>
+      <button class="form-submit" style="max-width:400px;margin:0 auto" onclick="openPilotForm()">📲 BOOK YOUR PILOT NOW</button>
+      <p style="font-size:0.8rem;color:var(--text-muted);margin-top:16px">Direct Founder Access · No Hardware Cost · DPDP Ready</p>
+    </div>
+  </div>
+</section>
+
+<!-- STICKY CONVERSION BAR -->
+<div class="sticky-cta" id="stickyCta" style="display:none">
+  <span>Ready to turn your walk-ins into regulars?</span>
+  <button class="sticky-cta-btn" onclick="openPilotForm()">→ Book a Pilot Restaurant</button>
+  <button class="sticky-cta-close" onclick="document.getElementById('stickyCta').remove()">✕</button>
+</div>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ TOP</button>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="footer-logo">KELLNER</div>
+      <p class="footer-tagline">Turn First-Timers Into Regulars. Automatically.</p>
+      <p style="font-size:0.8rem;color:var(--text-muted);margin-top:8px">AI-Powered Customer Memory for Indian Restaurants</p>
+    </div>
+    <div class="footer-nav">
+      <p class="footer-nav-title">Quick Links</p>
+      <div class="footer-nav-grid">
+        <a href="#need">🔥 The Burn</a><a href="#audience">🎭 The Crew</a>
+        <a href="#gap">🌪️ The Gap</a><a href="#swot">💪 SWOT It</a>
+        <a href="#forces">⚔️ 5 Forces</a><a href="#competitors">🕵️ Rivals</a>
+        <a href="#positioning">🎯 Our Angle</a><a href="#partners">🤝 Squad Goals</a>
+        <a href="#campaigns">🚀 GTM Blitz</a><a href="#tech">⚡ The Stack</a>
+        <a href="#roadmap">🗺️ The Plan</a>
+      </div>
+    </div>
+    <div class="footer-contact">
+      <p class="footer-nav-title">Get In Touch</p>
+      <a href="https://wa.me/918081083203?text=I%20want%20to%20know%20more%20about%20Kellner" class="footer-wa-btn" target="_blank">📲 WhatsApp Us</a>
+      <p style="font-size:0.85rem;margin-top:12px;color:var(--text-muted)">📧 hello@kellner.in</p>
+      <p style="font-size:0.8rem;margin-top:8px;color:var(--text-muted)">Gurugram, Haryana, India</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Kellner · Gurugram, India · Built for Indian Restaurants</div>
+</footer>
+
+<!-- CURSOR GLOW -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Chat Panel -->
+<div class="chat-panel" id="chatPanel">
+  <div class="chat-header">
+    <span>💬 Ask Kellner AI</span>
+    <button onclick="toggleChat()" class="chat-close">✕</button>
+  </div>
+  <div class="chat-messages" id="chatMessages">
+    <div class="chat-bubble bot">Hey 👋 I'm Kellner's AI assistant. Ask me anything about the product, market, or how to get started.</div>
+  </div>
+  <div class="chat-chips">
+    <button class="chip" onclick="askChip('What problem does Kellner solve?')">What problem does Kellner solve?</button>
+    <button class="chip" onclick="askChip('How does pricing work?')">How does pricing work?</button>
+    <button class="chip" onclick="askChip('How do I become a pilot?')">How do I become a pilot?</button>
+  </div>
+  <a href="https://wa.me/918081083203?text=I%20want%20to%20know%20more%20about%20Kellner" target="_blank" class="chat-wa-btn">📲 Chat on WhatsApp</a>
+</div>
+
+<!-- PILOT BOOKING FORM MODAL -->
+<div class="modal-overlay" id="pilotModal" onclick="if(event.target===this)closePilotForm()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closePilotForm()">✕</button>
+    <div class="modal-header">
+      <div class="modal-badge">🚀 Limited Pilot Spots — Gurgaon Only</div>
+      <h2 class="modal-title">Book Your Pilot Restaurant</h2>
+      <p class="modal-sub">30 days free. We'll set up at your restaurant. See results before you pay a rupee.</p>
+    </div>
+    <form class="pilot-form" id="pilotForm" onsubmit="submitPilotForm(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name *</label>
+          <input type="text" id="fName" placeholder="Rahul Sharma" required autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" id="fPhone" placeholder="98xxxxxxxx" required pattern="[0-9]{10}" maxlength="10">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Restaurant Name *</label>
+        <input type="text" id="fRestaurant" placeholder="e.g. Chai Point, Sector 29" required>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Location / Area</label>
+          <input type="text" id="fLocation" placeholder="Sector 29, Cyber Hub, MG Road...">
+        </div>
+        <div class="form-group">
+          <label>Current POS System</label>
+          <select id="fPos">
+            <option value="">-- Select (optional) --</option>
+            <option>Petpooja</option>
+            <option>Posist</option>
+            <option>UrbanPiper</option>
+            <option>Other</option>
+            <option>None / Manual</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="form-submit">📲 Confirm My Pilot Slot — WhatsApp Now</button>
+      <p class="form-note">We'll WhatsApp you within 2 hours · No credit card · No BS</p>
+    </form>
+    <div class="form-success" id="formSuccess" style="display:none">
+      <div class="success-icon">✅</div>
+      <h3>You're on the list!</h3>
+      <p>Opening WhatsApp to confirm your slot...</p>
+      <p style="font-size:0.8rem;margin-top:8px;color:var(--text-muted)">If WhatsApp didn't open, message us at <strong style="color:var(--accent-primary)">+91 8081083203</strong></p>
+    </div>
+  </div>
+</div>
+
+<!-- Floating AI Orb Chatbot -->
+<div class="chatbot-orb" id="chatOrb" title="Kellner AI" onclick="toggleChat()">
+  <div class="orb-ring orb-ring-1"></div>
+  <div class="orb-ring orb-ring-2"></div>
+  <div class="orb-ring orb-ring-3"></div>
+  <div class="orb-core-inner">K</div>
+</div>
+
+<script src="charts.js"></script>
+<script>
+// ============ SCROLL PROGRESS BAR ============
+const progressBar = document.getElementById('progressBar');
+function updateProgress() {
+  const scrolled = window.scrollY;
+  const total = document.body.scrollHeight - window.innerHeight;
+  progressBar.style.width = (scrolled / total * 100) + '%';
+}
+window.addEventListener('scroll', updateProgress, {passive: true});
+
+// ============ CYCLING HERO WORD ============
+(function() {
+  const words = document.querySelectorAll('.cycling-word .word');
+  if (!words.length) return;
+  let idx = 0;
+  // Activate first word immediately
+  words[0].classList.add('active');
+  setInterval(() => {
+    const current = words[idx];
+    // Slide current word out upward
+    current.classList.remove('active');
+    current.classList.add('exit');
+    setTimeout(() => current.classList.remove('exit'), 400);
+    // Advance and slide next word in from below
+    idx = (idx + 1) % words.length;
+    words[idx].classList.add('active');
+  }, 2500);
+})();
+
+// ============ SCROLL ENTRANCE ANIMATIONS ============
+(function() {
+  const revealEls = document.querySelectorAll(
+    '.card, .kpi, .analysis-box, .force-card, .campaign-card, .timeline-item, .section-title, .section-desc, .section-badge, .chart-wrap, .callout, .p-orb, .comp-table, .persona-orbs'
+  );
+  revealEls.forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(28px)';
+    el.style.transition = 'opacity 0.55s cubic-bezier(0.4,0,0.2,1), transform 0.55s cubic-bezier(0.4,0,0.2,1)';
+  });
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        // Stagger siblings for a cascade feel
+        const siblings = [...e.target.parentElement.children].filter(c => c.style.opacity === '0');
+        const delay = Math.min(siblings.indexOf(e.target), 5) * 60;
+        setTimeout(() => {
+          e.target.style.opacity = '1';
+          e.target.style.transform = 'translateY(0)';
+        }, delay);
+        revealObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  revealEls.forEach(el => revealObs.observe(el));
+})();
+
+// ============ HERO ORB PARALLAX ============
+const orbScene = document.querySelector('.orb-scene');
+window.addEventListener('scroll', () => {
+  if (!orbScene) return;
+  const y = window.scrollY;
+  orbScene.style.transform = `translateY(${y * 0.3}px) scale(${1 - y * 0.0003})`;
+  orbScene.style.opacity = `${1 - y * 0.002}`;
+}, { passive: true });
+
+// ============ BACK TO TOP ============
+const backToTop = document.getElementById('backToTop');
+const mainNav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  if (y > 600) { backToTop.classList.add('visible'); } else { backToTop.classList.remove('visible'); }
+  if (mainNav) { if (y > 40) mainNav.classList.add('scrolled'); else mainNav.classList.remove('scrolled'); }
+}, {passive:true});
+
+// ============ STICKY CTA (show after #gap) ============
+const stickyCta = document.getElementById('stickyCta');
+const gapSection = document.getElementById('gap');
+const ctaObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (!e.isIntersecting && window.scrollY > (gapSection ? gapSection.offsetTop : 800)) {
+      stickyCta.style.display = 'flex';
+    }
+  });
+}, { threshold: 0.1 });
+if (gapSection) ctaObs.observe(gapSection);
+
+// ============ HAMBURGER MENU ============
+const hamburger = document.getElementById('hamburger');
+const navOverlay = document.getElementById('navOverlay');
+const navClose = document.getElementById('navClose');
+function closeNav() { navOverlay.classList.remove('open'); }
+if (hamburger) hamburger.addEventListener('click', () => navOverlay.classList.add('open'));
+if (navClose) navClose.addEventListener('click', closeNav);
+
+// ============ SCROLL SPY (active nav) ============
+const navLinks = document.querySelectorAll('.nav-links a[data-section]');
+const sections = document.querySelectorAll('section[id]');
+const spyObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(a => a.classList.remove('active-nav'));
+      const active = document.querySelector('.nav-links a[data-section="' + e.target.id + '"]');
+      if (active) active.classList.add('active-nav');
+    }
+  });
+}, { threshold: 0.4 });
+sections.forEach(s => spyObs.observe(s));
+
+// ============ HUMOR TOASTS & MEMES ============
+const toasts = [
+  { section: 'need', msg: '🔥 Ouch. Losing ₹2.1L/mo because your waiter left for a ₹500 raise. Peak Gurgaon behavior 😭', delay: 1000 },
+  { section: 'audience', msg: '🎭 PSA: Your first 100 customers are literally a CA, a South Delhi MBA, and a "Dad said no" guy 👔', delay: 1000 },
+  { section: 'gap', msg: '🌪️ Zomato tracks delivery. Petpooja tracks bills. You track... vibes? Time to fix that 📉', delay: 1000 },
+  { section: 'swot', msg: '💪 "First-mover advantage" slaps harder when competitors are sleeping like it\'s a Sunday in Noida 😴', delay: 1000 },
+  { section: 'forces', msg: '⚔️ DPDP Act + AI memory = compliance minefield nobody else wants to cross. First mover takes all. 🏆', delay: 1000 },
+  { section: 'competitors', msg: '🕵️ Spoiler: Zomato is too busy delivering 10-minute chai to build this. We own the dine-in ☕', delay: 1000 },
+  { section: 'positioning', msg: '🎯 "Bhaiya regular hain, kuch badhiya lagao" — We made an AI out of this Indian emotion 🧡', delay: 1000 },
+  { section: 'partners', msg: '🤝 150 Petpooja resellers. They already visit every restaurant monthly. We\'re just adding one more upsell. 📦', delay: 1000 },
+  { section: 'campaigns', msg: '🚀 Sector 29 is ground zero. More drops than a Friday night at Cyber Hub 🍻', delay: 1000 },
+  { section: 'tech', msg: '⚡ Local-first arch. Because Cyber Hub\'s WiFi dies faster than New Year resolutions 💀', delay: 1000 },
+  { section: 'roadmap', msg: '🗺️ 500 restaurants. 18 months. You\'re building the blueprint right now. No pressure. 😤', delay: 1000 },
+];
+
+const shownToasts = new Set();
+const toastContainer = document.getElementById('toastContainer');
+
+function showToast(msg) {
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.innerHTML = '<span class="toast-close" onclick="this.parentNode.remove()">✕</span>' + msg;
+  toastContainer.appendChild(el);
+  setTimeout(() => el.classList.add('toast-show'), 100);
+  setTimeout(() => { el.classList.remove('toast-show'); setTimeout(() => el.remove(), 500); }, 6000);
+}
+
+const sectionObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const id = e.target.id;
+      const t = toasts.find(t => t.section === id);
+      if (t && !shownToasts.has(id)) {
+        shownToasts.add(id);
+        setTimeout(() => showToast(t.msg), t.delay);
+      }
+    }
+  });
+}, { threshold: 0.3 });
+document.querySelectorAll('section[id]').forEach(s => sectionObs.observe(s));
+
+// ============ DYNAMIC DATA ANIMATIONS ============
+function countUp(el) {
+  const target = parseFloat(el.getAttribute('data-target'));
+  const prefix = el.getAttribute('data-prefix') || '';
+  const suffix = el.getAttribute('data-suffix') || '';
+  const duration = 2000; // 2 seconds
+  const start = 0;
+  const startTime = performance.now();
+
+  function updateCount(currentTime) {
+    const elapsed = currentTime - startTime;
+    const progress = Math.min(elapsed / duration, 1);
+    
+    // Ease out expo
+    const easeProgress = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
+    const current = start + (target - start) * easeProgress;
+    
+    // Format: if target is float, keep 1 decimal if needed
+    const formatted = Number.isInteger(target) ? Math.floor(current) : current.toFixed(1);
+    el.textContent = `${prefix}${formatted}${suffix}`;
+
+    if (progress < 1) {
+      requestAnimationFrame(updateCount);
+    }
+  }
+  requestAnimationFrame(updateCount);
+}
+
+const dynamicObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      if (e.target.classList.contains('stat-counter')) {
+        countUp(e.target);
+        dynamicObs.unobserve(e.target);
+      } else if (e.target.classList.contains('stat-bar-fill')) {
+        e.target.style.width = e.target.getAttribute('data-width');
+        dynamicObs.unobserve(e.target);
+      } else if (e.target.classList.contains('comp-table')) {
+        e.target.querySelectorAll('.highlight-col').forEach(c => c.classList.add('shimmer'));
+      }
+    }
+  });
+}, { threshold: 0.2 });
+
+document.querySelectorAll('.stat-counter, .stat-bar-fill, .comp-table').forEach(el => dynamicObs.observe(el));
+
+// ============ CHAT PANEL ============
+const chatAnswers = {
+  'What problem does Kellner solve?': 'Kellner solves the invisible churn problem. Restaurants lose ₹2.1L/month when their regulars stop coming — and nobody knows why. Your waiter quits, the memory is gone, and the regular becomes a stranger. Kellner rebuilds that memory permanently using AI.',
+  'How does pricing work?': 'Kellner is ₹2,999/month per restaurant. No commission, no percentage of sales. You own all your customer data. First 30 days are free — see results before you pay.',
+  'How do I become a pilot?': 'We\'re onboarding 3 pilot restaurants in Gurgaon Sector 29 & Cyber Hub right now. WhatsApp us or click "Book a Pilot Restaurant" and we\'ll set up a 15-minute demo at your place, 3pm any day.'
+};
+
+function toggleChat() {
+  const panel = document.getElementById('chatPanel');
+  panel.classList.toggle('chat-open');
+}
+
+function askChip(q) {
+  const msgs = document.getElementById('chatMessages');
+  const userBubble = document.createElement('div');
+  userBubble.className = 'chat-bubble user';
+  userBubble.textContent = q;
+  msgs.appendChild(userBubble);
+  setTimeout(() => {
+    const botBubble = document.createElement('div');
+    botBubble.className = 'chat-bubble bot';
+    botBubble.textContent = chatAnswers[q] || 'Great question! WhatsApp us for a fuller answer 📲';
+    msgs.appendChild(botBubble);
+    msgs.scrollTop = msgs.scrollHeight;
+  }, 600);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+// ============ CURSOR GLOW ============
+const cursorGlow = document.getElementById('cursorGlow');
+document.addEventListener('mousemove', (e) => {
+  cursorGlow.style.left = e.clientX + 'px';
+  cursorGlow.style.top = e.clientY + 'px';
+});
+
+// ============ PILOT FORM MODAL ============
+function openPilotForm() {
+  document.getElementById('pilotModal').classList.add('modal-open');
+  document.getElementById('pilotForm').style.display = '';
+  document.getElementById('formSuccess').style.display = 'none';
+  document.body.style.overflow = 'hidden';
+}
+function closePilotForm() {
+  document.getElementById('pilotModal').classList.remove('modal-open');
+  document.body.style.overflow = '';
+}
+function submitPilotForm(e) {
+  e.preventDefault();
+  const name = document.getElementById('fName').value.trim();
+  const phone = document.getElementById('fPhone').value.trim();
+  const restaurant = document.getElementById('fRestaurant').value.trim();
+  const location = document.getElementById('fLocation').value.trim();
+  const pos = document.getElementById('fPos').value;
+  // Show success state
+  document.getElementById('pilotForm').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'flex';
+  // Build WhatsApp message
+  const msg = encodeURIComponent(
+    `Hi! I want to book a Kellner pilot slot.\n\n` +
+    `👤 Name: ${name}\n` +
+    `🍽️ Restaurant: ${restaurant}\n` +
+    `📍 Location: ${location || 'Not specified'}\n` +
+    `📱 Phone: ${phone}\n` +
+    `🖥️ POS: ${pos || 'Not specified'}\n\n` +
+    `Please confirm my free 30-day pilot slot!`
+  );
+  setTimeout(() => {
+    window.open(`https://wa.me/918081083203?text=${msg}`, '_blank');
+  }, 800);
+}
+// Close modal on Escape key
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePilotForm(); });
+</script>
+</body>
+</html>
